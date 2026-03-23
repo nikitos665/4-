@@ -1,0 +1,14 @@
+C:\Users\Никита\source\repos\class2\class2\bin\Debug\net10.0\class2.exe
+C:\Users\Никита\source\repos\class2\class2\bin\Debug\net10.0\class2.deps.json
+C:\Users\Никита\source\repos\class2\class2\bin\Debug\net10.0\class2.runtimeconfig.json
+C:\Users\Никита\source\repos\class2\class2\bin\Debug\net10.0\class2.dll
+C:\Users\Никита\source\repos\class2\class2\bin\Debug\net10.0\class2.pdb
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.AssemblyInfoInputs.cache
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.AssemblyInfo.cs
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.csproj.CoreCompileInputs.cache
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.dll
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\refint\class2.dll
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.pdb
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\class2.genruntimeconfig.cache
+C:\Users\Никита\source\repos\class2\class2\obj\Debug\net10.0\ref\class2.dll
